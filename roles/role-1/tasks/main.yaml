@@ -1,0 +1,5 @@
+- name: call common role
+  include_role:
+  #import_rule:
+    name: common
+    

@@ -1,0 +1,15 @@
+- name: A
+  debug: 
+    msg: "Hi from msg A"  
+
+- name: B
+  debug: 
+    msg: "Hi from msg B"  
+
+- name: C
+  debug: 
+    msg: "Hi from msg C"  
+
+- name: D
+  debug: 
+    msg: "Hi from msg D"  
