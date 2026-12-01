@@ -1,6 +1,6 @@
 - name: call common role
-  include_role:
-  #import_rule:
+  #include_role:
+  import_rule:
     name: common
   when: OS == "redhat"
   tags:
