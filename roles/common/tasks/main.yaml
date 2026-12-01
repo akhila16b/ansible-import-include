@@ -15,9 +15,9 @@
 - name: C
   debug: 
     msg: "Hi from msg C"  
-  when: OS == "redhat"
+  #when: OS == "redhat"
 
 - name: D
   debug: 
     msg: "Hi from msg D"  
-  when: OS == "redhat"
+  #when: OS == "redhat"
