@@ -5,8 +5,8 @@
 - name: B
   debug: 
     msg: "Hi from msg B"  
-  tags:
-    hi
+  # tags:
+  #   hi
 
 # - name: change the variable
 #   set_fact: # We can create variables in tasks using set_fact
