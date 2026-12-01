@@ -6,6 +6,10 @@
   debug: 
     msg: "Hi from msg B"  
 
+- name: change the variable
+  set_fact: # We can create variables in tasks using set_fact
+    OS: "Debian"
+
 - name: C
   debug: 
     msg: "Hi from msg C"  
