@@ -1,6 +1,6 @@
 - name: A
   debug: 
-    msg: "Hi from msg A {{ items }}"  
+    msg: "Hi from msg A {{ item }}"  
   tags:
     hi
 
